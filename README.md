@@ -67,3 +67,5 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 ## Contact me
 
 Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com).
+
+**[LinkedIn](https://www.linkedin.com/in/zawmyaw/)** · **[Facebook](https://www.facebook.com/zawmyawnyi)** · **[X](https://x.com/ZawmyawNyi)**
