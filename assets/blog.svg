@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Growth and Design Journal">
-  <style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:800;fill:#1b2748}</style>
-  <rect width="1200" height="630" fill="#a9c8ff"/>
-  <text x="70" y="250" font-size="92">Growth &amp;</text><text x="70" y="350" font-size="92">Design</text><text x="70" y="450" font-size="92">Journal</text>
-  <rect x="640" y="90" width="470" height="600" rx="14" fill="#fff"/>
-  <rect x="685" y="140" width="260" height="34" fill="#1b2748"/>
-  <rect x="685" y="205" width="380" height="190" fill="#6b1736"/>
-  <path d="M715 360C780 200 850 390 915 305S1010 240 1040 250" fill="none" stroke="#a9c8ff" stroke-width="13" stroke-linecap="round"/>
-  <path d="M685 445h380M685 490h380M685 535h250" stroke="#b9bfd0" stroke-width="14"/>
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#1b2d2f"/><stop offset="1" stop-color="#24404a"/></linearGradient></defs>
+  <style>text{font-family:Georgia,'Times New Roman',serif;fill:#fff}</style>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <text x="70" y="250" font-size="96">Growth &amp;</text><text x="70" y="360" font-size="96">Design</text><text x="70" y="470" font-size="96">Journal</text>
+  <rect x="620" y="110" width="640" height="600" rx="22" fill="#101d27" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="660" cy="146" r="10" fill="#ff6b5f"/><circle cx="692" cy="146" r="10" fill="#f5bd4f"/><circle cx="724" cy="146" r="10" fill="#61c554"/>
+  <rect x="622" y="180" width="640" height="500" fill="#eefaf3"/>
+  <rect x="664" y="220" width="280" height="34" rx="6" fill="#0b2a2e"/>
+  <rect x="664" y="286" width="600" height="190" rx="16" fill="#12423d"/>
+  <path d="M700 440C780 270 860 470 930 380S1080 330 1200 345" fill="none" stroke="#5effb5" stroke-width="12" stroke-linecap="round"/>
+  <path d="M664 520h560M664 562h560M664 604h360" stroke="#c3d6d0" stroke-width="15"/>
 </svg>

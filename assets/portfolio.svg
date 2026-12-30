@@ -1,9 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="My portfolio">
-  <style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;font-weight:800;fill:#fff}</style>
-  <defs><pattern id="s" width="150" height="150" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="150" height="150" fill="#1b2748"/><rect width="50" height="150" fill="#8a2a4d"/><rect x="72" width="10" height="150" fill="#a9c8ff"/></pattern></defs>
-  <rect width="1200" height="630" fill="#6b1736"/>
-  <rect x="680" width="520" height="630" fill="url(#s)"/>
-  <text x="70" y="300" font-size="92">My</text><text x="70" y="400" font-size="92">portfolio</text>
-  <rect x="780" y="140" width="320" height="350" rx="14" fill="#fff"/>
-  <circle cx="940" cy="250" r="58" fill="#1b2748"/><path d="M840 430c0-70 45-105 100-105s100 35 100 105z" fill="#6b1736"/>
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#2d4c4e"/><stop offset="1" stop-color="#43593a"/></linearGradient><path id="s" d="M0-50C4-10 10-4 50 0 10 4 4 10 0 50-4 10-10 4-50 0-10-4-4-10 0-50z"/></defs>
+  <style>text{font-family:Georgia,'Times New Roman',serif;fill:#fff}</style>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <text x="70" y="310" font-size="96">My</text><text x="70" y="420" font-size="96">portfolio</text>
+  <rect x="620" y="110" width="640" height="600" rx="22" fill="#101d27" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="660" cy="146" r="10" fill="#ff6b5f"/><circle cx="692" cy="146" r="10" fill="#f5bd4f"/><circle cx="724" cy="146" r="10" fill="#61c554"/>
+  <rect x="622" y="180" width="640" height="500" fill="#081822"/>
+  <g fill="none" stroke="#9fe0d0" stroke-opacity=".2" stroke-width="2"><circle cx="910" cy="400" r="170"/><circle cx="910" cy="400" r="250"/></g>
+  <circle cx="910" cy="290" r="50" fill="#fff"/><circle cx="910" cy="278" r="17" fill="#0b2a2e"/><path d="M880 322c0-20 14-30 30-30s30 10 30 30z" fill="#0b2a2e"/>
+  <rect x="750" y="376" width="320" height="30" rx="8" fill="#fff"/><rect x="800" y="426" width="220" height="16" rx="8" fill="#7fd0bd"/>
+  <rect x="780" y="480" width="120" height="46" rx="10" fill="#fff"/><rect x="918" y="480" width="120" height="46" rx="10" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+  <g fill="#5effb5"><use href="#s" transform="translate(700 270) scale(.5)"/><use href="#s" transform="translate(1128 500) scale(.8)"/></g>
 </svg>

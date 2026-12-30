@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" role="img" aria-labelledby="t d">
   <title id="t">My journey, 2022 to 2026</title>
   <desc id="d">2022 finished school and computer course. 2023 school teacher at CODEC. 2024 monitoring at Save the Children and IELTS assistant trainer at CNRS. 2025 ICT assistant trainer at CNRS. 2026 building websites and freelancing.</desc>
-  <style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.y{font-size:36px;font-weight:800;fill:#a9c8ff}.h{font-size:28px;font-weight:700;fill:#fff}.p{font-size:23px;fill:#dbe4fb}</style>
-  <rect width="900" height="610" rx="20" fill="#1b2748"/>
-  <path d="M190 75V535" stroke="#a9c8ff" stroke-width="5"/>
-  <g fill="#6b1736" stroke="#fff" stroke-width="5">
+  <style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.y{font-family:Georgia,'Times New Roman',serif;font-size:36px;fill:#7fd0bd}.h{font-size:28px;font-weight:700;fill:#fff}.p{font-size:23px;fill:#a9b8bf}</style>
+  <rect width="900" height="610" rx="28" fill="#081c27"/>
+  <path d="M190 75V535" stroke="#7fd0bd" stroke-width="5"/>
+  <g fill="#081c27" stroke="#5effb5" stroke-width="5">
     <circle cx="190" cy="75" r="14"/><circle cx="190" cy="190" r="14"/><circle cx="190" cy="305" r="14"/><circle cx="190" cy="420" r="14"/><circle cx="190" cy="535" r="14"/>
   </g>
   <g class="y"><text x="60" y="87">2022</text><text x="60" y="202">2023</text><text x="60" y="317">2024</text><text x="60" y="432">2025</text><text x="60" y="547">2026</text></g>

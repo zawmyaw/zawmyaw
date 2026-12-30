@@ -1,12 +1,12 @@
-<img src="assets/banner.svg" alt="Mohammed Jubair: data, design and translation" width="100%">
+<img src="assets/banner.svg" alt="Hi, I'm Mohammed Jubair: interpreter, translator, data analyst and graphic designer" width="100%">
 
 **[Portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Bright Path](https://zawmyaw.github.io/website/)** · **[Blog](https://zawmyaw.github.io/Blog-Website/)** · **[Email](mailto:pcrc.mdjubair@gmail.com)**
 
-Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya translation. I spent my first working years teaching, training and supporting community programmes, and I now make free learning tools for the web too.
+Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I spent my first working years teaching, training and supporting community programmes, and I now make free learning tools for the web too.
 
 ## At a glance
 
-- **Work:** data analysis, annotation, graphic design and translation
+- **Work:** interpreting, translation, data entry and analysis, graphic design and websites
 - **Newest project:** Bright Path, a free learning website in simple English
 - **Before:** CODEC, Save the Children and CNRS, 2023 – 2026
 - **Languages:** English, Rohingya, Burmese and Bangla
@@ -34,7 +34,9 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 | **Data** | Data analysis, data entry and annotation |
 | **Design** | Logos, banners and social media posts |
 | **Marketing** | Social media management and promo videos |
-| **Language** | English ⇄ Rohingya translation and transcription |
+| **Language** | English ⇄ Rohingya interpreting, translation and transcription |
+| **Software** | Simple websites like Bright Path, built with the help of AI |
+| **Also** | Research and networking |
 | **Training** | ICT and English classroom support, and IELTS preparation help |
 
 ## My journey
@@ -69,3 +71,5 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com).
 
 **[LinkedIn](https://www.linkedin.com/in/zawmyaw/)** · **[Facebook](https://www.facebook.com/zawmyawnyi)** · **[X](https://x.com/ZawmyawNyi)**
+
+<sub>Design style based on [Personalfolio](https://www.figma.com/community/file/1297484254996536416) by Sunal Sood and Shashi K., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with changes.</sub>
