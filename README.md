@@ -2,13 +2,14 @@
 
 **[Portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Bright Path](https://zawmyaw.github.io/website/)** · **[Blog](https://zawmyaw.github.io/Blog-Website/)** · **[Email](mailto:pcrc.mdjubair@gmail.com)**
 
-Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I spent my first working years teaching, training and supporting community programmes, and I now make free learning tools for the web too.
+Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I also work as an assistant ICT trainer at CNRS, study Computer Science online and make free learning tools for the web.
 
 ## At a glance
 
 - **Work:** interpreting, translation, data entry and analysis, graphic design and websites
 - **Newest project:** Bright Path, a free learning website in simple English
-- **Before:** CODEC, Save the Children and CNRS, 2023 – 2026
+- **Experience:** CODEC, Save the Children and CNRS, 2023 – present
+- **Studying:** Computer Science online at the University of the People
 - **Languages:** English, Rohingya, Burmese and Bangla
 - **Learning now:** advanced digital tools for freelancing
 - **Open to:** freelance work and collaboration
@@ -41,28 +42,38 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 
 ## My journey
 
-<img src="assets/journey.svg" alt="My journey from finishing school in 2022 to freelancing and building websites in 2026" width="100%">
+<img src="assets/journey.svg" alt="My journey from finishing school in 2022 to studying Computer Science and building websites in 2026" width="100%">
 
 <details>
 <summary>Read my journey as text</summary>
 
-- **2025 – 2026:** Assistant Trainer, Advanced ICT, CNRS
+- **Sep 2026 – present:** Computer Science, University of the People
+- **Oct 2026 – present:** RhEAP Program for Higher Education
+- **2025 – present:** Assistant Trainer, Advanced ICT, CNRS
 - **2024 – 2025:** Assistant Trainer, IELTS Preparation, CNRS
 - **2024:** Assistant Monitor Officer, Save the Children
 - **2023:** School Teacher, CODEC
 - **2020 – 2022:** Basic and Advanced Computer Course, UNHCR-CODEC EPRC Project
-- **2016 – 2022:** Secondary School Certificate, Shine-Star Model Private Academy
+- **2017 – 2022:** Secondary School Certificate, Shine-Star Model Private Academy
 
 </details>
 
 ## Certificates
 
 <details>
-<summary>See my 3 certificates</summary>
+<summary>See my 11 certificates</summary>
 
-- Community Health Work (CHW), Level 1
+- Community Health Worker (CHW), Level 1
 - Basic and Advanced Computer Skills, UNHCR-CODEC EPRC Project
 - IELTS General Training
+- EF SET Certificate
+- Matriculation Passed Certificate
+- SSC Certificate
+- A Complete Guide to Game Design
+- Mastering Game Programming
+- Introduction to CRM with HubSpot
+- Introduction to Google Docs
+- Introduction to Project Management with ClickUp
 
 </details>
 
