@@ -1,36 +1,69 @@
 <img src="assets/banner.svg" alt="Mohammed Jubair: data, design and translation" width="100%">
 
-Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data analysis, annotation and graphic design. I also translate between English and Rohingya. Before freelancing, I worked in education and humanitarian programmes, including CNRS, Save the Children and CODEC.
+**[Portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Bright Path](https://zawmyaw.github.io/website/)** · **[Blog](https://zawmyaw.github.io/Blog-Website/)** · **[Email](mailto:pcrc.mdjubair@gmail.com)**
 
-**[See my portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Email me](mailto:pcrc.mdjubair@gmail.com)**
+Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya translation. I spent my first working years teaching, training and supporting community programmes, and I now make free learning tools for the web too.
 
-## Projects
+## At a glance
 
-### 📖 [Bright Path](https://zawmyaw.github.io/website/)
+- **Work:** data analysis, annotation, graphic design and translation
+- **Newest project:** Bright Path, a free learning website in simple English
+- **Before:** CODEC, Save the Children and CNRS, 2023 – 2026
+- **Languages:** English, Rohingya, Burmese and Bangla
+- **Learning now:** advanced digital tools for freelancing
+- **Open to:** freelance work and collaboration
 
-A free learning website in simple English, with 132 short lessons and stories across 11 units. Topics include computer skills, science, life skills and Rohingya history. ([code](https://github.com/zawmyaw/website))
+## My projects
 
-### ✍️ [Growth & Design Journal](https://zawmyaw.github.io/Blog-Website/)
+<p>
+<a href="https://zawmyaw.github.io/website/"><img src="assets/bright-path.jpg" alt="Bright Path: free lessons in simple English" width="32%"></a>
+<a href="https://zawmyaw.github.io/Blog-Website/"><img src="assets/blog.svg" alt="Growth & Design Journal: marketing and design guides" width="32%"></a>
+<a href="https://zawmyaw.github.io/Portfolio/"><img src="assets/portfolio.svg" alt="My portfolio: services, work and certificates" width="32%"></a>
+</p>
 
-A blog of practical guides on digital marketing, social media, graphic design and video editing. ([code](https://github.com/zawmyaw/Blog-Website))
-
-### 💼 [Portfolio](https://zawmyaw.github.io/Portfolio/)
-
-My services, work experience and certificates in one page. ([code](https://github.com/zawmyaw/Portfolio))
+| Project | What it does | Links |
+|---|---|---|
+| **Bright Path** | 132 short lessons and stories in 11 units, with a question after each one. Built with the help of AI. | [Open](https://zawmyaw.github.io/website/) · [Code](https://github.com/zawmyaw/website) |
+| **Growth & Design Journal** | Practical guides on marketing, social media, design and video editing. | [Open](https://zawmyaw.github.io/Blog-Website/) · [Code](https://github.com/zawmyaw/Blog-Website) |
+| **Portfolio** | My services, work experience and certificates in one page. | [Open](https://zawmyaw.github.io/Portfolio/) · [Code](https://github.com/zawmyaw/Portfolio) |
 
 ## What I can help with
 
 | Area | Services |
 |---|---|
-| 📊 **Data** | Data analysis, data entry and annotation |
-| 🎨 **Design** | Logos, banners and social media posts |
-| 🎬 **Marketing** | Social media management and promo videos |
-| 🌍 **Language** | English ⇄ Rohingya translation and transcription |
+| **Data** | Data analysis, data entry and annotation |
+| **Design** | Logos, banners and social media posts |
+| **Marketing** | Social media management and promo videos |
+| **Language** | English ⇄ Rohingya translation and transcription |
+| **Training** | ICT and English classroom support, and IELTS preparation help |
 
-**Languages:** English, Rohingya, Burmese, Bangla
+## My journey
 
-**Learning now:** advanced digital tools for freelancing
+<img src="assets/journey.svg" alt="My journey from finishing school in 2022 to freelancing and building websites in 2026" width="100%">
 
-## Work with me
+<details>
+<summary>Read my journey as text</summary>
 
-I'm open to freelance work and collaboration. Send me an email at [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com).
+- **2025 – 2026:** Assistant Trainer, Advanced ICT, CNRS
+- **2024 – 2025:** Assistant Trainer, IELTS Preparation, CNRS
+- **2024:** Assistant Monitor Officer, Save the Children
+- **2023:** School Teacher, CODEC
+- **2020 – 2022:** Basic and Advanced Computer Course, UNHCR-CODEC EPRC Project
+- **2016 – 2022:** Secondary School Certificate, Shine-Star Model Private Academy
+
+</details>
+
+## Certificates
+
+<details>
+<summary>See my 3 certificates</summary>
+
+- Community Health Work (CHW), Level 1
+- Basic and Advanced Computer Skills, UNHCR-CODEC EPRC Project
+- IELTS General Training
+
+</details>
+
+## Contact me
+
+Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com).

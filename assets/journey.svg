@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" role="img" aria-labelledby="t d">
+  <title id="t">My journey, 2022 to 2026</title>
+  <desc id="d">2022 finished school and computer course. 2023 school teacher at CODEC. 2024 monitoring at Save the Children and IELTS assistant trainer at CNRS. 2025 ICT assistant trainer at CNRS. 2026 building websites and freelancing.</desc>
+  <style>text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.y{font-size:36px;font-weight:800;fill:#a9c8ff}.h{font-size:28px;font-weight:700;fill:#fff}.p{font-size:23px;fill:#dbe4fb}</style>
+  <rect width="900" height="610" rx="20" fill="#1b2748"/>
+  <path d="M190 75V535" stroke="#a9c8ff" stroke-width="5"/>
+  <g fill="#6b1736" stroke="#fff" stroke-width="5">
+    <circle cx="190" cy="75" r="14"/><circle cx="190" cy="190" r="14"/><circle cx="190" cy="305" r="14"/><circle cx="190" cy="420" r="14"/><circle cx="190" cy="535" r="14"/>
+  </g>
+  <g class="y"><text x="60" y="87">2022</text><text x="60" y="202">2023</text><text x="60" y="317">2024</text><text x="60" y="432">2025</text><text x="60" y="547">2026</text></g>
+  <g class="h"><text x="235" y="70">Finished school (SSC)</text><text x="235" y="185">School teacher</text><text x="235" y="300">Assistant monitor and IELTS trainer</text><text x="235" y="415">Assistant trainer, Advanced ICT</text><text x="235" y="530">Freelancing and building websites</text></g>
+  <g class="p"><text x="235" y="102">And a basic and advanced computer course</text><text x="235" y="217">Community Development Centre (CODEC)</text><text x="235" y="332">Save the Children and CNRS</text><text x="235" y="447">CNRS</text><text x="235" y="562">Bright Path, a blog and a portfolio</text></g>
+</svg>
