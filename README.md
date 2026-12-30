@@ -53,7 +53,7 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 - **2024 – 2025:** Assistant Trainer, IELTS Preparation, CNRS
 - **2024:** Assistant Monitor Officer, Save the Children
 - **2023:** School Teacher, CODEC
-- **2020 – 2022:** Basic and Advanced Computer Course, UNHCR-CODEC EPRC Project
+- **2022:** Basic and Advanced Computer Course, UNHCR-CODEC EPRC Project
 - **2017 – 2022:** Secondary School Certificate, Shine-Star Model Private Academy
 
 </details>
@@ -63,17 +63,17 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 <details>
 <summary>See my 11 certificates</summary>
 
-- Community Health Worker (CHW), Level 1
-- Basic and Advanced Computer Skills, UNHCR-CODEC EPRC Project
-- IELTS General Training
-- EF SET Certificate
-- Matriculation Passed Certificate
-- SSC Certificate
-- A Complete Guide to Game Design
-- Mastering Game Programming
-- Introduction to CRM with HubSpot
-- Introduction to Google Docs
-- Introduction to Project Management with ClickUp
+- [Community Health Worker (CHW), Level 1](https://zawmyaw.github.io/Portfolio/assets/certificates/community-health-worker.jpg): UNHCR and CNRS, 360-hour training, 2024
+- [Advanced Computer Course](https://zawmyaw.github.io/Portfolio/assets/certificates/advanced-computer-course.jpg): UNHCR-CODEC, July – December 2022, grade A+
+- [Basic Computer Course](https://zawmyaw.github.io/Portfolio/assets/certificates/basic-computer-course.jpg): UNHCR-CODEC, January – June 2022, grade A+
+- [EF SET English Certificate](https://cert.efset.org/P9seRo): B2 Upper Intermediate, 53/100, October 2026
+- [From Code to Creation: Mastering Game Programming](https://courses.edx.org/certificates/d46406be925640d1abd97e9c5f8d1045): HP on edX, August 2026
+- [A Complete Guide to Game Design](https://courses.edx.org/certificates/62471d9b8e0f4ac684fdb9ec9bd341fa): HP on edX, August 2026
+- [Introduction to Project Management with ClickUp](https://coursera.org/verify/Q3B3VW4QZROI): Coursera, November 2026
+- [Introduction to Google Docs](https://coursera.org/verify/NDBVQXTM8ZCB): Coursera, November 2026
+- [Introduction to CRM with HubSpot](https://coursera.org/verify/NRRL8KRHJA5A): Coursera, November 2026
+- IELTS General Training: British Council, March 2025
+- [Standard Ten / SSC certificate](https://zawmyaw.github.io/Portfolio/assets/certificates/standard-ten.jpg): Shine-Star Model Private Academy, 2022
 
 </details>
 
