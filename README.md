@@ -2,6 +2,8 @@
 
 **Computer Science student at the University of the People**
 
+**[▶ Watch my 28-second introduction](https://zawmyaw.github.io/Portfolio/#hello)**
+
 **[Portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Bright Path](https://zawmyaw.github.io/website/)** · **[Blog](https://zawmyaw.github.io/Blog-Website/)** · **[Email](mailto:pcrc.mdjubair@gmail.com)**
 
 Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I also work as an assistant ICT trainer at CNRS and make free learning tools for the web.
