@@ -85,6 +85,6 @@ Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and Englis
 
 Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com).
 
-**[LinkedIn](https://www.linkedin.com/in/zawmyaw/)** · **[Facebook](https://www.facebook.com/zawmyawnyi)** · **[X](https://x.com/ZawmyawNyi)**
+**[LinkedIn](https://www.linkedin.com/in/zawmyaw/)** · **[YouTube](https://www.youtube.com/@risewithjubair70)** · **[Facebook](https://www.facebook.com/zawmyawnyi)** · **[Instagram](https://www.instagram.com/zaw_myaw/)** · **[X](https://x.com/ZawmyawNyi)**
 
 <sub>Design style based on [Personalfolio](https://www.figma.com/community/file/1297484254996536416) by Sunal Sood and Shashi K., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with changes.</sub>
