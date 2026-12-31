@@ -4,6 +4,8 @@
 <a href="https://zawmyaw.github.io/Portfolio/"><img src="assets/button-portfolio.png" height="33" alt="Portfolio"></a>
 <a href="https://github.com/ICT-Learning-with-Jubair"><img src="assets/button-ict.png" height="33" alt="Free ICT lessons"></a>
 <a href="https://www.linkedin.com/in/zawmyaw/"><img src="assets/button-linkedin.png" height="33" alt="LinkedIn"></a>
+<a href="https://doi.org/10.5281/zenodo.25841338"><img src="assets/button-paper.png" height="33" alt="My research paper on Zenodo"></a>
+<a href="https://scholar.google.com/citations?user=4rw3c_cAAAAJ"><img src="assets/button-scholar.png" height="33" alt="Google Scholar"></a>
 <a href="https://www.youtube.com/@risewithjubair70"><img src="assets/button-youtube.png" height="33" alt="YouTube"></a>
 <a href="https://x.com/ZawmyawNyi"><img src="assets/button-x.png" height="33" alt="X profile"></a>
 <a href="mailto:pcrc.mdjubair@gmail.com"><img src="assets/button-email.png" height="33" alt="Email"></a>
@@ -39,6 +41,12 @@
 | **ICT Learning with Jubair** | A free computer book, a keyboard poster, a password video and a short history of the computer. Made with the help of AI. | [Open](https://github.com/ICT-Learning-with-Jubair) |
 | **Growth & Design Journal** | Practical guides on marketing, social media, design and video editing. | [Open](https://zawmyaw.github.io/Blog-Website/) · [Code](https://github.com/zawmyaw/Blog-Website) |
 | **Portfolio** | My services, work experience and certificates in one page. | [Open](https://zawmyaw.github.io/Portfolio/) · [Code](https://github.com/zawmyaw/Portfolio) |
+
+## My research
+
+**[From Exclusion to Genocide to Exile: The Rohingya in Myanmar and Bangladesh](https://doi.org/10.5281/zenodo.25841338)** (Zenodo, 2026)
+
+A review of court and UN documents, reports and studies. It is a preprint, so it is not peer reviewed. Written with the help of AI. See also my [Google Scholar profile](https://scholar.google.com/citations?user=4rw3c_cAAAAJ).
 
 ## My journey
 
@@ -115,6 +123,6 @@ I have 11 certificates. **Click a name to see the certificate.** Click a group t
 
 ## Contact me
 
-Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/zawmyaw/), [Facebook](https://www.facebook.com/zawmyawnyi) and [Instagram](https://www.instagram.com/zaw_myaw/).
+Do you have a project or a question? Write to [pcrc.mdjubair@gmail.com](mailto:pcrc.mdjubair@gmail.com), or find me on [LinkedIn](https://www.linkedin.com/in/zawmyaw/), [Google Scholar](https://scholar.google.com/citations?user=4rw3c_cAAAAJ), [Facebook](https://www.facebook.com/zawmyawnyi) and [Instagram](https://www.instagram.com/zaw_myaw/).
 
 <sub>Page layout inspired by [jowddin](https://github.com/jowddin). Design style based on [Personalfolio](https://www.figma.com/community/file/1297484254996536416) by Sunal Sood and Shashi K., [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with changes.</sub>
