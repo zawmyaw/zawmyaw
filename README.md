@@ -1,8 +1,10 @@
 <img src="assets/banner.svg" alt="Hi, I'm Mohammed Jubair: interpreter, translator, data analyst and graphic designer" width="100%">
 
+**Computer Science student at the University of the People**
+
 **[Portfolio](https://zawmyaw.github.io/Portfolio/)** · **[Bright Path](https://zawmyaw.github.io/website/)** · **[Blog](https://zawmyaw.github.io/Blog-Website/)** · **[Email](mailto:pcrc.mdjubair@gmail.com)**
 
-Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I also work as an assistant ICT trainer at CNRS, study Computer Science online and make free learning tools for the web.
+Hi, I'm Mohammed Jubair 👋 I'm a freelancer working in data, design and English ⇄ Rohingya interpreting and translation. I also work as an assistant ICT trainer at CNRS and make free learning tools for the web.
 
 ## At a glance
 
